@@ -6,3 +6,59 @@ Our project aims to create a system that allows users to build applications for 
 
 ### Ethics and Responsible Use
 Our ethics and responsible-use statement (privacy, security, licensing, attribution, and AI use) is in [Ethics_Statement.md](Ethics_Statement.md). Third-party notices are in [NOTICE.md](NOTICE.md).
+
+# Table of Contents
+## 1 - Team Name and Project Abstract
+
+Our team name is Data-Day, made up of Nate Heath, Elliot Warner, William Thomas, and Professor Jillian Aurisano (project advisor).
+
+Abstact: We are developing an open-source LED application platform powered by an Orange Pi Zero 3 and a 32x64 LED matrix. The platform allows users to navigate and run applications using a dial button control. Developers can create custom applications through a simplified SDK without needing to manage hardware-specific details.
+
+## 2 - Project Description
+Our project is an open-source LED application platform designed to make creating and running applications on a programmable LED display more accessible. The platform is built around an Orange Pi Zero 3 connected to a 32×64 LED matrix display, with a physical rotary dial and button that allow users to navigate and interact with installed applications.
+
+The goal of the project is to simplify the development of applications for LED displays by providing a reusable software platform and software development kit (SDK). Developing directly for LED hardware can require developers to understand device-specific details, such as display drivers, pixel positioning, and input handling. Our platform aims to abstract these complexities behind a consistent interface, allowing developers to focus on building application functionality rather than managing the underlying hardware.
+
+Applications will run locally on the Orange Pi and use the SDK to interact with the display and other supported device features. The platform will manage application installation, selection, and execution. Users will be able to browse available applications using the dial and launch their selection with the button. Interaction within the program is possible via another dial button. Network-based functionality will support transferring and managing applications on the device, while application execution and display rendering will take place locally.
+
+The project is intended to support both end users and developers. End users will have a simple, physical way to access and interact with different applications displayed on the LED matrix. Developers will have an open-source foundation that provides the tools and interfaces needed to create their own applications without having to build the hardware integration from scratch.
+
+## 3 - User Stories and Design Diagrams
+- [User Stories](google.com)
+- [D0 - High Level Design](Design_Diagrams/D0_High_Level_Design.pdf)
+- [D1 - Detailed Design](Design_Diagrams/D1_Detailed_Design.pdf)
+- [D2 - Detailed Design](Design_Diagrams/D2_Detailed_Design.pdf)
+
+## 4 - Project Tasks and Timeline
+[Task List, Milestones, Timeline, and Effort Matrix](Planning/TaskList_Milestones_Timeline_EffortMatrix.pdf)
+
+## 5 - ABET Concerns Essay
+[Ethics Statement](Constraints_Essay.md)
+
+## 6 - Fall Presentation Slideshow
+[PPT Slides](Presentation/DataDay_Presentation_Final.pptx)
+
+## 7 - Self-Assessment Essays
+- [Nate Heath](Nate.md)
+- [Elliot Warner](Elliot.md)
+- [William Thomas](William.md)
+
+## 8 - Professional Biographies
+- [Nate Heath](Nate.md)
+- [Elliot Warner](Elliot.md)
+- [William Thomas](William.md)
+
+## 9 - Budget
+
+|Item|Qty|Cost|Paid by or donated by|
+|---|---|---|---|
+|Orange Pi Zero 3|3|$39.99 ea, $119.97 total|Purchased by UC|				
+|64x32 HUB75 LED panel|3|$34.55 ea, $103.65 total|Purchased by UC|
+Rotary encoders (dial buttons)|6|$16.77 total|Eventually purchased by UC|
+Power supply, microSD, wiring|3|$45.72 ea, $137.16 total|Eventually purchased by UC|		
+
+Total to date: $223.62, $0 paid by team members
+
+Design target: about $150 per reproducible device. The Expo plan shows three physical units.
+
+## 10 - Appendix
