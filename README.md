@@ -24,7 +24,7 @@ Applications will run locally on the Orange Pi and use the SDK to interact with 
 The project is intended to support both end users and developers. End users will have a simple, physical way to access and interact with different applications displayed on the LED matrix. Developers will have an open-source foundation that provides the tools and interfaces needed to create their own applications without having to build the hardware integration from scratch.
 
 ## 3 - User Stories and Design Diagrams
-- [User Stories](google.com)
+- [User Stories](Design_Diagrams/D0_High_Level_Design.pdf)
 - [D0 - High Level Design](Design_Diagrams/D0_High_Level_Design.pdf)
 - [D1 - Detailed Design](Design_Diagrams/D1_Detailed_Design.pdf)
 - [D2 - Detailed Design](Design_Diagrams/D2_Detailed_Design.pdf)
