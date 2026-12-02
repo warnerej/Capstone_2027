@@ -33,7 +33,8 @@ The project is intended to support both end users and developers. End users will
 [Task List, Milestones, Timeline, and Effort Matrix](Planning/TaskList_Milestones_Timeline_EffortMatrix.pdf)
 
 ## 5 - ABET Concerns Essay
-[Ethics Statement](Constraints_Essay.md)
+[Project Constraints Essay](Constraints_Essay.md)
+[Ethics Statement](Ethics_Statement.md)
 
 ## 6 - Fall Presentation Slideshow
 [PPT Slides](Presentation/DataDay_Presentation_Final.pptx)
