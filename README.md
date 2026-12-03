@@ -62,7 +62,7 @@ The project is intended to support both end users and developers. End users will
 ## 7 - Self-Assessment Essays
 - [Nate Heath](Self_Assessment_Essays/Nate_Self_Assessment.md)
 - [Elliot Warner](Elliot.md)
-- [William Thomas](William.md)
+- [William Thomas](Self_Assessment_Essays/William_Self_Assessment.md)
 
 ## 8 - Professional Biographies
 - [Nate Heath](Nate.md)
@@ -133,3 +133,12 @@ The detailed feedback, owners, and action statuses are in [Advisor_Feedback.md](
   - Technical Specification: tech stack, constraints, and legal sections
   - Dial test cases (TC-05 to TC-12, TC-37 to TC-39)
   - Ethics statement, third-party notices, and licensing rules
+
+#### William Thomas
+- Design Notebook: [William's Notebook](notebooks/thomas_notebook.md)
+- Primary responsibilities: Orange Pi / Central Processing, SDK, Quality Assurance, Documentation 
+- Supporting contributions:
+  - Orange Pi application-management design: operating-system requirements, app lifecycle, launch and stop behavior, state handling, package validation, local install workflows, etc. 
+  - Design work for the Device Application, including application management, slot lookup, and error handling
+  - Technical Specification: Orange Pi platform and Device Application responsibilities
+  - Test planning for uploads, validation, installed-app listing, removal, and recovery
