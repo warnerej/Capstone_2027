@@ -61,7 +61,7 @@ The project is intended to support both end users and developers. End users will
 
 ## 7 - Self-Assessment Essays
 - [Nate Heath](Self_Assessment_Essays/Nate_Self_Assessment.md)
-- [Elliot Warner](Elliot.md)
+- [Elliot Warner](Self_Assessment_Essays/Elliot_Self_Assessment.md)
 - [William Thomas](Self_Assessment_Essays/William_Self_Assessment.md)
 
 ## 8 - Professional Biographies
