@@ -99,6 +99,22 @@ Design target: about $150 per reproducible device. The Expo plan shows three phy
 
 ### Meeting Notes
 
+#### Advisor Review — November 17, 2026
+
+**Attendees:** Nate Heath, Elliot Warner, William Thomas, and Prof. Jillian Aurisano
+
+**Purpose:** Review the Data-Day presentation, project direction, and end-of-term plan.
+
+We talked about changing the presentation so it tells the story of our project instead of following the original course layout. Jillian thought the project was well conceived and that we had divided the work well.
+
+We also talked about what we need to finish and explain clearly. We want the core framework working after winter break so we can focus on building the demo applications in the spring. To make that possible, we updated the timeline to prioritize the hardware and SDK before the break.
+
+Jillian suggested explaining the two dial buttons in more detail, either on the slide or while presenting. We kept the diagram simple and added to the speaker notes to explain how the dials handle system navigation and application input.
+
+We need to check that the third-party licenses are valid and confirm them with Jillian. Elliot was assigned to do the audit by November 25. The feedback log still lists it as in progress, so we need to confirm whether it has been completed. We also added extra time to the schedule in case the scope changes or we run into hardware or integration problems.
+
+The detailed feedback, owners, and action statuses are in [Advisor_Feedback.md](Presentation/Advisor_Feedback.md). The presentation timing and rehearsal details are in [Run_Sheet.md](Presentation/Run_Sheet.md).
+
 ### Proof of Effort
 #### Nate Heath
 - Design Notebook: [Nate's Notebook](Notebooks/heath_notebook.md)
