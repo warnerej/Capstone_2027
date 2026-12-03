@@ -41,7 +41,7 @@ The project is intended to support both end users and developers. End users will
 [PPT Slides](Presentation/DataDay_Presentation_Final.pptx)
 
 ## 7 - Self-Assessment Essays
-- [Nate Heath](Nate.md)
+- [Nate Heath](Self_Assessment_Essays/Nate_Self_Assessment.md)
 - [Elliot Warner](Elliot.md)
 - [William Thomas](William.md)
 
