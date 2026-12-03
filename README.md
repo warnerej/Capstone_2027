@@ -29,7 +29,7 @@ The project is intended to support both end users and developers. End users will
 - [D1 - Detailed Design](Design_Diagrams/D1_Detailed_Design.pdf)
 - [D2 - Detailed Design](Design_Diagrams/D2_Detailed_Design.pdf)
 - [Requirements](Requirements_Document.md)
-- [Technical Specifications](Technical_Specifications.md)
+- [Technical Specification](Technical_Specification.md)
 - [Test Plan](Test_Plan.md)
 - Traceability Matrix
 
@@ -83,3 +83,28 @@ Total to date: $223.62, $0 paid by team members
 Design target: about $150 per reproducible device. The Expo plan shows three physical units.
 
 ## 10 - Appendix
+### References
+
+### Repository and Supporting Documents
+- [GitHub Repository](https://github.com/warnerej/Capstone_2027)
+- [Requirements Document](Requirements_Document.md)
+- [Technical Specification](Technical_Specification.md)
+- [Test Plan](Test_Plan.md)
+- [User Stories](User_Stories.md)
+- [Design Diagram D0](Design_Diagrams/D0_High_Level_Design.pdf)
+- [Design Diagram D1](Design_Diagrams/D1_Detailed_Design.pdf)
+- [Design Diagram D2](Design_Diagrams/D2_Detailed_Design.pdf)
+- [Project Tasklist](Tasklist.md)
+- [Project Milestones](Planning/TaskList_Milestones_Timeline_EffortMatrix.pdf)
+
+### Meeting Notes
+
+### Proof of Effort
+#### Nate Heath
+- Design Notebook: [Nate's Notebook](Notebooks/heath_notebook.md)
+- Primary responsibilities: LED Display, SDK, and Quality Assurance
+- Supporting contributions:
+  - Display interface and framebuffer design
+  - SDK drawing-function design
+  - Display and SDK test planning
+  - Integration and debugging
