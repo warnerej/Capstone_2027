@@ -28,6 +28,25 @@ The project is intended to support both end users and developers. End users will
 - [D0 - High Level Design](Design_Diagrams/D0_High_Level_Design.pdf)
 - [D1 - Detailed Design](Design_Diagrams/D1_Detailed_Design.pdf)
 - [D2 - Detailed Design](Design_Diagrams/D2_Detailed_Design.pdf)
+- [Requirements](Requirements_Document.md)
+- [Technical Specifications](Technical_Specifications.md)
+- [Test Plan](Test_Plan.md)
+- Traceability Matrix
+
+| Requirement ID | Requirement | Design Component(s) | Status | Test Cases |
+|---|---|---|---|---|
+| REQ-01 | Display application-generated content on the LED matrix, with every pixel addressable by its horizontal and vertical coordinates. | D0: Display Module; D1: SDK Framebuffer and Display Driver; D2: Pixel addressing and frame validation | Specified; tests not run | TC-01–TC-04 |
+| REQ-02 | Allow users to navigate the installed application list using clockwise and counterclockwise dial rotation. | D0: Dial Button; D1: GPIO Input and Selection View; D2: Rotation handling, selection-index boundaries, and debouncing | Specified; tests not run | TC-05–TC-08 |
+| REQ-03 | Allow users to select and launch the highlighted application by pressing the dial button. | D0: Dial Button and Orange Pi; D1: Input Handling and Application Runtime; D2: Application launch, switching, and invalid entry-point handling | Specified; tests not run | TC-09–TC-12 |
+| REQ-04 | Provide SDK functions for clearing the display, setting pixels, drawing supported text and shapes, and presenting a frame. | D0: SDK and Display Module; D1: SDK-to-Display Driver Interface; D2: Drawing operations, color validation, clipping, and frame presentation | Specified; tests not run | TC-13–TC-16 |
+| REQ-05 | Allow developers to upload application files to the device over a local network. | D0: Local Machine, Upload Server, and Orange Pi; D1: I5/I6 Upload Interfaces and REST API; D2: File validation, storage, and upload failure handling | Specified; tests not run | TC-17–TC-20 |
+| NFR-02 | Reject application files with invalid structures or files flagged by the malicious-code checker. | D0: Upload Server; D1: Upload Validation Interface; D2: File sanitization, scanner rules, and invalid-file handling | Specified; tests not run | TC-21–TC-24 |
+| REQ-06 | Maintain a list of installed applications and provide it to the application-selection view. | D0: Orange Pi Application Runtime; D1: Application Registry and Selection View; D2: Application-list persistence and empty-device handling | Specified; tests not run | TC-25–TC-27 |
+| REQ-07 | Allow developers to remove an installed application without removing the core software or other applications. | D0: Orange Pi and Upload Server; D1: Application Management API; D2: Application removal and file-system isolation | Specified; tests not run | TC-28–TC-30 |
+| REQ-08 | Return to the application-selection view after an application is stopped or terminates unexpectedly. | D0: Orange Pi Application Runtime; D1: Application Lifecycle Management; D2: Clean exit, crash handling, and recovery behavior | Specified; tests not run | TC-31–TC-33 |
+| NFR-01 | Update the displayed frame within 0.5 seconds after receiving a completed frame. | D0: Display Module; D1: SDK and Display Driver Interface; D2: Frame presentation, refresh timing, and concurrent drawing | Specified; tests not run | TC-34–TC-36 |
+| NFR-03 | Allow a user to select and launch an installed application within 20 seconds. | D0: Dial Button and Orange Pi; D1: Selection View and Application Runtime; D2: Application navigation and launch workflow | Specified; tests not run | TC-37–TC-39 |
+| NFR-04 | Recover to the application-selection view within 10 seconds after an application terminates unexpectedly. | D0: Orange Pi Application Runtime; D1: Application Lifecycle Management; D2: Crash detection and recovery timing | Specified; tests not run | TC-40–TC-42 |
 
 ## 4 - Project Tasks and Timeline
 [Task List, Milestones, Timeline, and Effort Matrix](Planning/TaskList_Milestones_Timeline_EffortMatrix.pdf)
