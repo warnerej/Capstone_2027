@@ -124,3 +124,12 @@ The detailed feedback, owners, and action statuses are in [Advisor_Feedback.md](
   - SDK drawing-function design
   - Display and SDK test planning
   - Integration and debugging
+
+#### Elliot Warner
+- Design Notebook: [Elliot's Notebook](Notebooks/warner_notebook.md)
+- Primary responsibilities: Dials, Upload Server, SDK, Documentation
+- Supporting contributions:
+  - Technology choices (FastAPI and React)
+  - Technical Specification: tech stack, constraints, and legal sections
+  - Dial test cases (TC-05 to TC-12, TC-37 to TC-39)
+  - Ethics statement, third-party notices, and licensing rules
